@@ -76,7 +76,7 @@ _Francis Howgill._--Seeing you are pleased to let me answer to my indictment,
 which I am willing to do: I have been of good behaviour, and shall so continue;
 but it seems a hard thing to me and full of severity,
 seeing I am obliged to appear to answer an indictment of so high a nature,
-if prosecuted against me, which, tends to the loss of my liberty for life,
+if prosecuted against me, which tends to the loss of my liberty for life,
 and my estate forever.
 I hope the court will not envy my liberty for five months.
 
@@ -178,7 +178,7 @@ and some were very loving and affectionate to him.
 Being thus committed on the 23rd of 1st month, 1664,
 he was detained a prisoner about five months;
 and a great part of the time of this imprisonment kept very strictly,
-a charge being giving by the justices several times,
+a charge being given by the justices several times,
 that none should be suffered to speak with him; and the jailer being a cruel man,
 was ready to execute their orders to the utmost,
 and kept him so close that none were suffered to come to him or speak with him,
@@ -265,7 +265,7 @@ and since that time, I have been committed prisoner these five months;
 some of which time, I have been kept under great restraint,
 my friends not permitted to speak to me.
 Thus briefly I have given you an account hitherto,
-and as to the path the substance thereof, with the representation of my case,
+and as to the oath the substance thereof, with the representation of my case,
 is presented unto the court already, unto which I have set my hand;
 and also shall in these words testify the same in open court, if required;
 and seeing it is the very substance the law does require, I desire it may be accepted,
@@ -327,7 +327,7 @@ give me some reasons why you do not go.
 _Francis Howgill._--I have many to give you if you have patience to hear me: first,
 God dwells not in temples made with men`'s hands: second,
 the parish house has been a temple for idols, that is, for the mass and the rood;
-and I dare have no fellowship with idols, nor worship in idols temples:
+and I dare have no fellowship with idols, nor worship in idols`' temples:
 for what have we to do with idols, their temples and worship.
 
 [.discourse-part]
@@ -487,7 +487,7 @@ though I envy no man`'s liberty.
 
 [.discourse-part]
 _Judge._--O yes!
-I can instance you many tip and down the country that are premunired.
+I can instance you many up and down the country that are premunired.
 I have done it myself, pronounced sentence against several.
 
 [.discourse-part]
@@ -516,7 +516,7 @@ Francis then being silent, the judge pronounced the sentence, but spoke so low,
 that the prisoner, though near to him, could scarcely hear it.
 The sentence was: "`You are put out of the king`'s protection,
 and the benefit of the law; your lands are confiscated to the king during your life,
-and your goods and chattels forever; and you to be a prisoner during your life.
+and your goods and chattels forever; and you to be a prisoner during your life.`"
 
 [.discourse-part]
 _Francis Howgill._--A hard sentence for my obedience to the commands of Christ.
@@ -551,6 +551,6 @@ and that he was now counted worthy to suffer for it.
 That part of the sentence consigning him to imprisonment during life,
 was not supported by the act of parliament,
 and was afterwards clearly proved in the case of George Fox,
-before judges Hales and Wile; see [.book-title]#Richard Davie`'s Journal,# sixth edition, page 102-107.
+before judges Hales and Wild; see [.book-title]#Richard Davies`'s Journal,# sixth edition, page 102-107.
 
 --
